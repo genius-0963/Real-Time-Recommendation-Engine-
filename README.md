@@ -25,38 +25,6 @@ A horizontally scalable, real-time recommendation engine delivering personalized
 
 ---
 
-## 📑 Table of Contents
-
-- [Introduction](#-introduction)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Technology Stack](#-technology-stack)
-- [Repository Structure](#-repository-structure)
-- [High-Level Architecture](#-high-level-architecture)
-- [Low-Level Design](#-low-level-design)
-- [System Flow](#-system-flow)
-- [End-to-End Request Flow](#-end-to-end-request-flow)
-- [Recommendation Pipeline](#-recommendation-pipeline)
-- [API Documentation](#-api-documentation)
-- [Database Design](#-database-design)
-- [Kafka Architecture](#-kafka-architecture)
-- [Redis Usage](#-redis-usage)
-- [Kubernetes Architecture](#-kubernetes-architecture)
-- [CI/CD Pipeline](#-cicd-pipeline)
-- [Monitoring](#-monitoring)
-- [Scalability](#-scalability)
-- [Security](#-security)
-- [Performance Optimizations](#-performance-optimizations)
-- [Failure Recovery](#-failure-recovery)
-- [Local Setup](#-local-setup)
-- [Docker](#-docker)
-- [Testing](#-testing)
-- [Production Deployment](#-production-deployment)
-- [Future Improvements](#-future-improvements)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Acknowledgements](#-acknowledgements)
-
 ---
 
 ## 📖 Introduction
